@@ -1,0 +1,691 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <script>
+      document.documentElement.classList.remove("no-js");
+      document.documentElement.classList.add("js");
+    </script>
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-BDP1B2HTCK"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+
+      gtag("config", "G-BDP1B2HTCK");
+    </script>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Realm Code Jam — build a custom map with a team</title>
+    <meta
+      name="description"
+      content="Join the Realm Code Jam. Pick a role: Artist, Coder, or Designer. Prep with video tutorials and the in-game map editor, then build and publish a custom map with your team."
+    />
+    <meta property="og:title" content="Realm Code Jam — build a custom map with a team" />
+    <meta
+      property="og:description"
+      content="Pick a role: Artist, Coder, or Designer. No experience needed. The editor has an AI assistant and video tutorials for every role."
+    />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preload"
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Barlow:wght@400;500;600;700&display=swap"
+      as="style"
+      onload="this.onload=null;this.rel='stylesheet'"
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Barlow:wght@400;500;600;700&display=swap"
+      />
+    </noscript>
+    <link rel="stylesheet" href="/css/styles.min.css" />
+  </head>
+  <body class="jam-page">
+    <header class="site-header">
+      <div class="wrap site-header__inner">
+        <a class="brand" href="/">
+          <picture>
+            <img
+              class="brand__logo"
+              src="/assets/logo.avif"
+              alt=""
+              width="36"
+              height="36"
+              decoding="async"
+            />
+          </picture>
+          <span class="brand__name">Realm</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a
+            class="site-footer__icon"
+            href="https://www.youtube.com/@Realm-Game"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="YouTube"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8zM9.8 15.5v-7l6.3 3.5-6.3 3.5z"
+              />
+            </svg>
+          </a>
+          <a
+            class="site-footer__icon"
+            href="https://discord.realm-game.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Discord"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.894.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"
+              />
+            </svg>
+          </a>
+          <a
+            class="site-footer__icon"
+            href="https://store.steampowered.com/app/5372260"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Steam"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M11.979 0C5.678 0 .511 4.86.022 11.037l6.432 2.658c.545-.371 1.203-.59 1.912-.59.063 0 .125.004.188.008l2.861-4.142V8.91c0-2.495 2.028-4.524 4.524-4.524 2.494 0 4.524 2.029 4.524 4.524s-2.03 4.524-4.524 4.524h-.105l-4.076 2.911c0 .052.005.105.005.159 0 1.875-1.515 3.396-3.39 3.396-1.635 0-3.016-1.173-3.331-2.727L.436 14.57C1.718 19.999 6.382 24 12 24c6.627 0 12-5.373 12-12S18.606 0 11.979 0zM7.545 18.23c-.328.79-1.11 1.348-2.023 1.348-1.214 0-2.199-.985-2.199-2.199 0-.806.434-1.51 1.082-1.895l2.484 1.025c.037.625.268 1.204.656 1.721zm8.4-7.054c-1.25 0-2.262-1.013-2.262-2.262s1.012-2.262 2.262-2.262 2.262 1.013 2.262 2.262-1.012 2.262-2.262 2.262zm-7.558 5.727c0-.495.202-.942.528-1.267l-2.043-.844c-.144.425-.224.88-.224 1.354 0 1.258.625 2.37 1.583 3.036-.343-.608-.544-1.309-.544-2.062z"
+              />
+            </svg>
+          </a>
+          <a href="/forum/">Forum</a>
+          <a href="/jam/" aria-current="page">Code Jam</a>
+          <a
+            href="/#subscribe"
+            class="nav__subscribe"
+            id="header-subscribe-link"
+            data-sender-trigger="subscribe"
+            >Subscribe</a
+          >
+          <a href="/#donate">Donate</a>
+          <a
+            class="nav__download"
+            href="https://store.steampowered.com/app/5372260"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Download</a
+          >
+          <a
+            class="site-footer__icon"
+            href="https://github.com/RealmArcade/Realm"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"
+              />
+            </svg>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="jam-hero" aria-labelledby="jam-title">
+        <div class="wrap jam-hero__inner">
+          <p class="rule-heading">
+            <span class="rule-heading__line"></span> Realm Code Jam
+          </p>
+          <h1 id="jam-title" class="jam-hero__title">
+            Realm <span class="text-ember">Code Jam</span>
+          </h1>
+          <p class="jam-hero__offer" data-jam-copy="offerLine">
+            Join the Realm Code Jam. Build a custom map for a free, open-source
+            RTS. Pick a role: Artist, Coder, or Designer. No experience needed.
+          </p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="#signup">Join the Code Jam</a>
+            <a class="btn btn--ghost" href="#how-it-works">How it works</a>
+          </div>
+          <p class="jam-hero__player">
+            <a href="https://store.steampowered.com/app/5537420/"
+              class="jam-player-exit"
+              data-jam-link="demo"
+              data-jam-placement="player_exit_landing_hero"
+              data-jam-player-link
+              data-jam-location="landing_hero"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><span data-jam-copy="playerExitLanding"
+                >Just here to play? Get the demo on Steam</span
+              >
+              <span aria-hidden="true">→</span></a
+            >
+          </p>
+          <p class="jam-urgency" data-jam-copy="urgencyLine">
+            The next Code Jam is starting soon. Start your prep now to get ready.
+          </p>
+        </div>
+      </section>
+
+      <section id="how-it-works" class="section jam-section">
+        <div class="wrap">
+          <p class="rule-heading">
+            <span class="rule-heading__line"></span> How it works
+          </p>
+          <h2>What the Code Jam is</h2>
+          <p class="section__lead">
+            A Code Jam is a creator event. Small teams build one original map for
+            Realm and publish it to the Steam Workshop. One team has up to three
+            roles: Artist, Coder, and Designer.
+          </p>
+          <ol class="jam-steps">
+            <li class="panel jam-stepcard">
+              <span class="jam-stepcard__num" aria-hidden="true">1</span>
+              <h3>Pick a role</h3>
+              <p>
+                Choose Artist, Coder, or Designer. One primary role per person.
+                You can change your role at any time.
+              </p>
+            </li>
+            <li class="panel jam-stepcard">
+              <span class="jam-stepcard__num" aria-hidden="true">2</span>
+              <h3>Prep with tutorials</h3>
+              <p>
+                Watch short videos on YouTube and try the editor in the Steam
+                demo. No experience needed.
+              </p>
+            </li>
+            <li class="panel jam-stepcard">
+              <span class="jam-stepcard__num" aria-hidden="true">3</span>
+              <h3>Team up and build one map</h3>
+              <p>
+                Your team votes on the best idea, builds it together, and
+                publishes it to the Steam Workshop.
+              </p>
+            </li>
+          </ol>
+          <p class="jam-line">
+            Jams run one after another. There is always a project to work on.
+            <span data-jam-copy="urgencyLine"
+              >The next Code Jam is starting soon. Start your prep now to get ready.</span
+            >
+          </p>
+        </div>
+      </section>
+
+      <section id="roles" class="section jam-section">
+        <div class="wrap">
+          <p class="rule-heading">
+            <span class="rule-heading__line"></span> Three roles
+          </p>
+          <h2>Pick the part you like best</h2>
+          <p class="section__lead">
+            A team has up to three roles. You pick one primary role. The full
+            role description and prep tasks are in onboarding.
+          </p>
+          <ul class="jam-roles">
+            <li class="panel jam-rolecard">
+              <p class="jam-rolecard__tag">Artist</p>
+              <h3>The look of the map</h3>
+              <p>
+                3D models, icons, terrain editing and painting, placing props,
+                and textures.
+              </p>
+              <a class="link-accent" href="/jam/start/#role-artist"
+                >See the Artist role</a
+              >
+            </li>
+            <li class="panel jam-rolecard">
+              <p class="jam-rolecard__tag">Coder</p>
+              <h3>The rules of the map</h3>
+              <p>
+                Map scripts, triggers, unit stats, and mechanics. The AI
+                assistant writes the first version with you.
+              </p>
+              <a class="link-accent" href="/jam/start/#role-coder"
+                >See the Coder role</a
+              >
+            </li>
+            <li class="panel jam-rolecard">
+              <p class="jam-rolecard__tag">Designer</p>
+              <h3>The leader of the map</h3>
+              <p>
+                Test play, judge the fun and the polish, explain the mechanics
+                you want, fix balance, and report bugs.
+              </p>
+              <a class="link-accent" href="/jam/start/#role-designer"
+                >See the Designer role</a
+              >
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="no-experience" class="section jam-section">
+        <div class="wrap">
+          <p class="rule-heading">
+            <span class="rule-heading__line"></span> No experience needed
+          </p>
+          <h2>Anyone can make a map</h2>
+          <p class="section__lead">
+            The editor and the AI tools help you learn as you
+            build.
+          </p>
+          <ul class="jam-facts">
+            <li class="panel jam-fact">
+              <h3>The editor is inside the game</h3>
+              <p>
+                No separate tool to install. Open Realm in Steam and start
+                building.
+              </p>
+            </li>
+            <li class="panel jam-fact">
+              <h3>The editor has an AI assistant</h3>
+              <p>
+                The AI assistant helps with game assets and coding, so anyone
+                can make a game easily.
+              </p>
+            </li>
+            <li class="panel jam-fact">
+              <h3>Video tutorials exist for every role</h3>
+              <p>
+                Artist, Coder, and Designer each have step-by-step videos on
+                YouTube.
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="proof" class="section jam-section">
+        <div class="wrap">
+          <p class="rule-heading">
+            <span class="rule-heading__line"></span> Inside Realm
+          </p>
+          <h2>Made in the in-game editor</h2>
+          <p class="section__lead">
+            Sculpt terrain, place props, edit unit stats, and test play. Then
+            share your map on the Steam Workshop.
+          </p>
+          <div class="jam-proof-grid">
+            <figure class="jam-shot">
+              <picture>
+                <img
+                  src="/assets/screenshot_1_thumb.avif"
+                  alt="The Realm map editor with terrain tools and a top-down map"
+                  width="500"
+                  height="289"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+              <figcaption>The map editor with terrain and prop tools</figcaption>
+            </figure>
+            <figure class="jam-shot">
+              <picture>
+                <img
+                  src="/assets/screenshot_4_thumb.avif"
+                  alt="Realm creator directory screen"
+                  width="500"
+                  height="289"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+              <figcaption>Creator tools and community maps</figcaption>
+            </figure>
+            <figure class="jam-shot">
+              <picture>
+                <img
+                  src="/assets/screenshot_5_thumb.avif"
+                  alt="Realm map directory with custom maps"
+                  width="500"
+                  height="289"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+              <figcaption>Maps shared by the community</figcaption>
+            </figure>
+            <figure class="jam-shot">
+              <picture>
+                <img
+                  src="/assets/screenshot_3_thumb.avif"
+                  alt="Realm main menu inside the game"
+                  width="500"
+                  height="289"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+              <figcaption>The editor is inside the game, not a separate tool</figcaption>
+            </figure>
+          </div>
+
+          <div class="panel jam-proof-cta">
+            <div>
+              <h3>Try the game and the editor today</h3>
+              <p class="text-muted">
+                The demo is free on Steam. The map editor is inside the game.
+              </p>
+            </div>
+            <div class="btn-row">
+              <a href="https://store.steampowered.com/app/5537420/"
+                class="btn btn--primary"
+                data-jam-link="demo"
+                data-jam-placement="landing_proof"
+                data-jam-steam-link
+                data-jam-location="landing_proof"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Get the demo on Steam</a
+              >
+              <a href="https://store.steampowered.com/app/5372260/"
+                class="btn btn--outline"
+                data-jam-link="steamApp"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Wishlist Realm on Steam</a
+              >
+            </div>
+          </div>
+
+          <div class="jam-wishlist">
+            <p class="rule-heading">
+              <span class="rule-heading__line"></span> Wishlist on Steam
+            </p>
+            <div class="steam-widget">
+              <iframe
+                data-jam-embed="steamWidget"
+                title="Realm on Steam"
+                loading="lazy"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="signup" class="section jam-section">
+        <div class="wrap">
+          <div class="panel jam-signup">
+            <form
+              class="jam-form"
+              id="jam-signup-form"
+              action="/jam/start/"
+              method="get"
+              novalidate
+            >
+              <p class="rule-heading">
+                <span class="rule-heading__line"></span> Join the Code Jam
+              </p>
+              <label class="jam-form__label" for="jam-signup-email"
+                >Email</label
+              >
+              <input
+                class="jam-form__input"
+                id="jam-signup-email"
+                name="email"
+                type="email"
+                inputmode="email"
+                autocomplete="email"
+                placeholder="you@example.com"
+                maxlength="320"
+                aria-describedby="jam-signup-note jam-signup-error"
+              />
+              <p
+                class="jam-form__error"
+                id="jam-signup-error"
+                role="alert"
+                hidden
+              ></p>
+              <button class="btn btn--primary jam-form__submit" type="submit">
+                Join the Code Jam
+              </button>
+              <a
+                class="jam-skip"
+                href="/jam/start/?signup=skip"
+                id="jam-start-skip"
+                >Start without email</a
+              >
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="section jam-section">
+        <div class="wrap">
+          <p class="rule-heading">
+            <span class="rule-heading__line"></span> FAQ
+          </p>
+          <h2>Questions</h2>
+          <div class="jam-faq">
+            <details class="panel jam-faq__item">
+              <summary>Do I need to code?</summary>
+              <p>
+                Only if you choose The Coder role, but an AI assistant can help you.
+              </p>
+            </details>
+            <details class="panel jam-faq__item">
+              <summary>Do I need art skills?</summary>
+              <p>
+                Only if you choose The Artist role, but the editor has AI tools to help you.
+              </p>
+            </details>
+            <details class="panel jam-faq__item">
+              <summary>How long will it take?</summary>
+              <p>
+                A jam is one small map built by a team of up to three people. The initial version can be done over a weekend.
+                There's no long-term commitment. You can stay on the team to make improvements, move on to a different project, or stop participating at any time.
+              </p>
+            </details>
+            <details class="panel jam-faq__item">
+              <summary>What is Discord for?</summary>
+              <p>
+                Discord is where you meet your team, share your map idea, and
+                build together.
+              </p>
+            </details>
+            <details class="panel jam-faq__item">
+              <summary>What if my time is limited?</summary>
+              <p>
+                Start your prep now. Jams run one after another, so you will be
+                ready for the next one.
+              </p>
+            </details>
+            <details class="panel jam-faq__item">
+              <summary>What if I just want to play?</summary>
+              <p>
+                Totally fine. Get the demo on Steam and enjoy the game.
+                <a href="https://store.steampowered.com/app/5537420/"
+                  class="link-accent"
+                  data-jam-link="demo"
+                  data-jam-placement="player_exit_landing_faq"
+                  data-jam-player-link
+                  data-jam-location="landing_faq"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Get the demo on Steam</a
+                >.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section jam-section jam-final" aria-labelledby="jam-final-title">
+        <div class="wrap">
+          <div class="panel jam-final__box">
+            <p class="rule-heading">
+              <span class="rule-heading__line"></span> The next jam is starting
+              soon
+            </p>
+            <h2 id="jam-final-title">
+              Three roles. One map. Join the Code Jam.
+            </h2>
+            <p class="jam-final__line" data-jam-copy="urgencyLine">
+              The next Code Jam is starting soon. Start your prep now to get ready.
+            </p>
+            <div class="btn-row">
+              <a class="btn btn--primary" href="#signup">Join the Code Jam</a>
+              <a href="https://store.steampowered.com/app/5537420/"
+                class="btn btn--ghost"
+                data-jam-link="demo"
+                data-jam-placement="player_exit_landing_final"
+                data-jam-player-link
+                data-jam-location="landing_final"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><span data-jam-copy="playerExitLanding"
+                  >Just here to play? Get the demo on Steam</span
+                >
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap site-footer__inner">
+        <p class="brand">
+          <span class="brand__name">Realm</span>
+        </p>
+        <div class="site-footer__links">
+          <a
+            class="site-footer__icon"
+            href="https://www.youtube.com/@Realm-Game"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="YouTube"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8zM9.8 15.5v-7l6.3 3.5-6.3 3.5z"
+              />
+            </svg>
+          </a>
+          <a
+            class="site-footer__icon"
+            href="https://discord.realm-game.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Discord"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.894.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"
+              />
+            </svg>
+          </a>
+          <a
+            class="site-footer__icon"
+            href="https://store.steampowered.com/app/5372260"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Steam"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M11.979 0C5.678 0 .511 4.86.022 11.037l6.432 2.658c.545-.371 1.203-.59 1.912-.59.063 0 .125.004.188.008l2.861-4.142V8.91c0-2.495 2.028-4.524 4.524-4.524 2.494 0 4.524 2.029 4.524 4.524s-2.03 4.524-4.524 4.524h-.105l-4.076 2.911c0 .052.005.105.005.159 0 1.875-1.515 3.396-3.39 3.396-1.635 0-3.016-1.173-3.331-2.727L.436 14.57C1.718 19.999 6.382 24 12 24c6.627 0 12-5.373 12-12S18.606 0 11.979 0zM7.545 18.23c-.328.79-1.11 1.348-2.023 1.348-1.214 0-2.199-.985-2.199-2.199 0-.806.434-1.51 1.082-1.895l2.484 1.025c.037.625.268 1.204.656 1.721zm8.4-7.054c-1.25 0-2.262-1.013-2.262-2.262s1.012-2.262 2.262-2.262 2.262 1.013 2.262 2.262-1.012 2.262-2.262 2.262zm-7.558 5.727c0-.495.202-.942.528-1.267l-2.043-.844c-.144.425-.224.88-.224 1.354 0 1.258.625 2.37 1.583 3.036-.343-.608-.544-1.309-.544-2.062z"
+              />
+            </svg>
+          </a>
+          <a href="/forum/">Forum</a>
+          <a href="/jam/">Code Jam</a>
+          <a
+            href="/#subscribe"
+            class="site-footer__subscribe"
+            id="footer-subscribe-link"
+            data-sender-trigger="subscribe"
+            >Subscribe</a
+          >
+          <a href="/#donate">Donate</a>
+          <a
+            class="nav__download"
+            href="https://store.steampowered.com/app/5372260"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Download</a
+          >
+          <a
+            class="site-footer__icon"
+            href="https://github.com/RealmArcade/Realm"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/js/jam-config.js" defer></script>
+    <script src="/js/jam-common.js" defer></script>
+    <script src="/js/jam-landing.js" defer></script>
+  </body>
+</html>

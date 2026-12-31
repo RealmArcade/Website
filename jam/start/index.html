@@ -1,0 +1,1402 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <script>
+      document.documentElement.classList.remove("no-js");
+      document.documentElement.classList.add("js");
+    </script>
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-BDP1B2HTCK"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+
+      gtag("config", "G-BDP1B2HTCK");
+    </script>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Code Jam prep — Realm Code Jam</title>
+    <meta
+      name="description"
+      content="Your Realm Code Jam prep: meet the game, find your role, finish the role prep tasks, write your map idea, and join the Discord at the end."
+    />
+    <meta property="og:title" content="Code Jam prep — Realm Code Jam" />
+    <meta
+      property="og:description"
+      content="Meet the game, pick a role, prep with tutorials, and write your map idea. The editor is inside the game."
+    />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preload"
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Barlow:wght@400;500;600;700&display=swap"
+      as="style"
+      onload="this.onload=null;this.rel='stylesheet'"
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Barlow:wght@400;500;600;700&display=swap"
+      />
+    </noscript>
+    <link rel="stylesheet" href="/css/styles.min.css" />
+  </head>
+  <body class="jam-page">
+    <header class="site-header">
+      <div class="wrap site-header__inner">
+        <a class="brand" href="/">
+          <picture>
+            <img
+              class="brand__logo"
+              src="/assets/logo.avif"
+              alt=""
+              width="36"
+              height="36"
+              decoding="async"
+            />
+          </picture>
+          <span class="brand__name">Realm</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a
+            class="site-footer__icon"
+            href="https://www.youtube.com/@Realm-Game"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="YouTube"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8zM9.8 15.5v-7l6.3 3.5-6.3 3.5z"
+              />
+            </svg>
+          </a>
+          <a
+            class="site-footer__icon"
+            href="https://discord.realm-game.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Discord"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.894.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"
+              />
+            </svg>
+          </a>
+          <a
+            class="site-footer__icon"
+            href="https://store.steampowered.com/app/5372260"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Steam"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M11.979 0C5.678 0 .511 4.86.022 11.037l6.432 2.658c.545-.371 1.203-.59 1.912-.59.063 0 .125.004.188.008l2.861-4.142V8.91c0-2.495 2.028-4.524 4.524-4.524 2.494 0 4.524 2.029 4.524 4.524s-2.03 4.524-4.524 4.524h-.105l-4.076 2.911c0 .052.005.105.005.159 0 1.875-1.515 3.396-3.39 3.396-1.635 0-3.016-1.173-3.331-2.727L.436 14.57C1.718 19.999 6.382 24 12 24c6.627 0 12-5.373 12-12S18.606 0 11.979 0zM7.545 18.23c-.328.79-1.11 1.348-2.023 1.348-1.214 0-2.199-.985-2.199-2.199 0-.806.434-1.51 1.082-1.895l2.484 1.025c.037.625.268 1.204.656 1.721zm8.4-7.054c-1.25 0-2.262-1.013-2.262-2.262s1.012-2.262 2.262-2.262 2.262 1.013 2.262 2.262-1.012 2.262-2.262 2.262zm-7.558 5.727c0-.495.202-.942.528-1.267l-2.043-.844c-.144.425-.224.88-.224 1.354 0 1.258.625 2.37 1.583 3.036-.343-.608-.544-1.309-.544-2.062z"
+              />
+            </svg>
+          </a>
+          <a href="/forum/">Forum</a>
+          <a href="/jam/">Code Jam</a>
+          <a
+            href="/#subscribe"
+            class="nav__subscribe"
+            id="header-subscribe-link"
+            data-sender-trigger="subscribe"
+            >Subscribe</a
+          >
+          <a href="/#donate">Donate</a>
+          <a
+            class="nav__download"
+            href="https://store.steampowered.com/app/5372260"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Download</a
+          >
+          <a
+            class="site-footer__icon"
+            href="https://github.com/RealmArcade/Realm"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"
+              />
+            </svg>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="jam-start" class="jam-start">
+      <div class="jam-topbar" id="jam-topbar">
+        <div class="wrap jam-topbar__inner">
+          <div class="jam-topbar__progress">
+            <p class="jam-topbar__label">
+              <span>Code Jam prep</span>
+              <span class="jam-topbar__count" data-jam-progress-text>0 of 5 done</span>
+            </p>
+            <div
+              class="jam-progress"
+              role="progressbar"
+              aria-label="Code Jam prep progress"
+              aria-valuemin="0"
+              aria-valuemax="5"
+              aria-valuenow="0"
+              data-jam-progressbar
+            >
+              <span class="jam-progress__fill" data-jam-progress-fill></span>
+            </div>
+          </div>
+          <div class="jam-topbar__actions">
+            <button type="button" class="jam-reset js-only" data-jam-reset>
+              Reset progress
+            </button>
+            <a href="https://store.steampowered.com/app/5537420/"
+              class="jam-player-exit"
+              data-jam-link="demo"
+              data-jam-placement="player_exit_start_topbar"
+              data-jam-player-link
+              data-jam-location="start_topbar"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><span data-jam-copy="playerExitStart"
+                >Just want to play? Get the demo on Steam</span
+              >
+              <span aria-hidden="true">→</span></a
+            >
+          </div>
+        </div>
+      </div>
+
+      <nav class="jam-stepper" aria-label="Code Jam steps">
+        <ol class="wrap jam-stepper__list">
+          <li>
+            <a href="#step-0" data-jam-step-link="0"
+              ><span class="jam-stepper__num" aria-hidden="true">1</span>
+              <span>Meet the game</span></a
+            >
+          </li>
+          <li>
+            <a href="#step-1" data-jam-step-link="1"
+              ><span class="jam-stepper__num" aria-hidden="true">2</span>
+              <span>Find your role</span></a
+            >
+          </li>
+          <li>
+            <a href="#step-2" data-jam-step-link="2"
+              ><span class="jam-stepper__num" aria-hidden="true">3</span>
+              <span>Role prep</span></a
+            >
+          </li>
+          <li>
+            <a href="#step-3" data-jam-step-link="3"
+              ><span class="jam-stepper__num" aria-hidden="true">4</span>
+              <span>Map idea</span></a
+            >
+          </li>
+          <li>
+            <a href="#step-4" data-jam-step-link="4"
+              ><span class="jam-stepper__num" aria-hidden="true">5</span>
+              <span>Join Discord</span></a
+            >
+          </li>
+          <li>
+            <a href="#step-5" data-jam-step-link="5"
+              ><span class="jam-stepper__num" aria-hidden="true">6</span>
+              <span>Done</span></a
+            >
+          </li>
+        </ol>
+      </nav>
+
+      <aside class="jam-facts jam-facts--strip" aria-label="Why making a map is easy">
+        <ul class="wrap jam-facts__strip">
+          <li><strong>Editor inside the game.</strong> No separate tool to install.</li>
+          <li><strong>AI assistant included.</strong> Help with game assets and coding.</li>
+          <li><strong>Video tutorials for every role.</strong> Artist, Coder, Designer.</li>
+        </ul>
+      </aside>
+
+      <div class="wrap jam-start__body">
+        <p class="jam-note" data-jam-signup-note role="status" hidden></p>
+        <div id="jam-live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+        <!-- Step 0 -->
+        <section
+          class="jam-step"
+          id="step-0"
+          data-jam-step="0"
+          aria-labelledby="step-0-title"
+        >
+          <p class="jam-step__eyebrow">Step 1</p>
+          <h2 id="step-0-title" class="jam-step__title" tabindex="-1">
+            Meet the game
+          </h2>
+          <p class="section__lead">
+            Realm is a free, open-source arcade RTS for custom maps. Watch the
+            gameplay video, then try the free demo.
+          </p>
+
+          <div class="jam-video">
+            <iframe
+              data-jam-embed="intro"
+              title="Realm gameplay video"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <p class="jam-video__fallback">
+            <a href="https://youtu.be/C8BISUKnB2A"
+              class="link-accent"
+              data-jam-intro-link
+              data-jam-location="step0"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Open the gameplay video on YouTube</a
+            >
+          </p>
+
+          <ul class="jam-lines">
+            <li>
+              <strong>Realm</strong> is a free, open-source arcade RTS for
+              custom maps.
+            </li>
+            <li>
+              A <strong>custom map</strong> is a game made by players: new
+              terrain, units, rules, and goals.
+            </li>
+            <li>
+              <strong>You can make one.</strong> You bring the idea; your team
+              and the in-game editor build it.
+            </li>
+          </ul>
+
+          <div class="panel jam-first-task">
+            <h3>Your first task</h3>
+            <p>
+              Download the demo on Steam. The editor is inside the game, not a
+              separate tool to install.
+            </p>
+            <a href="https://store.steampowered.com/app/5537420/"
+              class="btn btn--primary"
+              data-jam-link="demo"
+              data-jam-placement="step0_demo"
+              data-jam-steam-link
+              data-jam-location="step0_demo"
+              data-jam-track-step="0"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Download the demo on Steam</a
+            >
+            <label class="jam-check" for="jam-first-task">
+              <input
+                class="jam-check__input"
+                type="checkbox"
+                id="jam-first-task"
+                data-jam-first-task
+              />
+              <span class="jam-check__box" aria-hidden="true"></span>
+              <span class="jam-check__label">Task Completed</span>
+            </label>
+          </div>
+
+          <div class="jam-step__nav">
+            <button
+              type="button"
+              class="btn btn--primary js-only"
+              data-jam-next="1"
+              disabled
+            >
+              Continue to Next Step
+            </button>
+          </div>
+        </section>
+
+        <!-- Step 1 -->
+        <section
+          class="jam-step"
+          id="step-1"
+          data-jam-step="1"
+          aria-labelledby="step-1-title"
+        >
+          <span id="roles" class="jam-anchor" aria-hidden="true"></span>
+          <p class="jam-step__eyebrow">Step 2</p>
+          <h2 id="step-1-title" class="jam-step__title" tabindex="-1">
+            Find your role
+          </h2>
+          <p class="section__lead">
+            Pick one primary role. Tools are beginner friendly, no experience is required. Tutorials and AI tools help when you get stuck. You can change your role at any time.
+          </p>
+
+          <div class="jam-roles jam-roles--full">
+            <article
+              class="panel jam-role"
+              id="role-artist"
+              data-jam-role-card="artist"
+            >
+              <p class="jam-role__tag">Artist</p>
+              <h3>The look of the map.</h3>
+              <dl class="jam-role__facts">
+                <dt>You will do</dt>
+                <dd>
+                  3D models, icons, terrain editing and painting, placing
+                  props, textures.
+                </dd>
+                <dt>Skills needed</dt>
+                <dd>Creative style. Eye for visual quality.</dd>
+              </dl>
+              <button
+                type="button"
+                class="btn btn--outline jam-role__pick js-only"
+                data-jam-role-pick="artist"
+                aria-pressed="false"
+              >
+                Pick Artist
+              </button>
+            </article>
+
+            <article
+              class="panel jam-role"
+              id="role-coder"
+              data-jam-role-card="coder"
+            >
+              <p class="jam-role__tag">Coder</p>
+              <h3>The rules of the map.</h3>
+              <dl class="jam-role__facts">
+                <dt>You will do</dt>
+                <dd>Map scripts, triggers, unit stats, mechanics.</dd>
+                <dt>Skills needed</dt>
+                <dd>
+                  Logical brain. Problem-solving. Persistence.
+                </dd>
+              </dl>
+              <button
+                type="button"
+                class="btn btn--outline jam-role__pick js-only"
+                data-jam-role-pick="coder"
+                aria-pressed="false"
+              >
+                Pick Coder
+              </button>
+            </article>
+
+            <article
+              class="panel jam-role"
+              id="role-designer"
+              data-jam-role-card="designer"
+            >
+              <p class="jam-role__tag">Designer</p>
+              <h3>
+                The leader of the map. The idea person with responsibility for
+                quality.
+              </h3>
+              <dl class="jam-role__facts">
+                <dt>You will do</dt>
+                <dd>
+                  Test play, judge the fun and the polish, explain the mechanics
+                  you want, fix stat balance, report bugs.
+                </dd>
+                <dt>Skills needed</dt>
+                <dd>
+                  Communication. Leadership. Strong opinions about fun.
+                </dd>
+              </dl>
+              <button
+                type="button"
+                class="btn btn--outline jam-role__pick js-only"
+                data-jam-role-pick="designer"
+                aria-pressed="false"
+              >
+                Pick Designer
+              </button>
+            </article>
+          </div>
+          <p class="jam-role__status" data-jam-role-status role="status">
+            No role picked yet.
+          </p>
+
+          <div class="panel jam-helper" id="role-helper">
+            <h3>Help me choose</h3>
+            <p>
+              Answer 3 quick questions. We suggest one role. You can still pick
+              any role.
+            </p>
+            <form id="jam-helper-form" novalidate>
+              <fieldset class="jam-helper__q">
+                <legend>
+                  1. When a game feels wrong, what do you notice first?
+                </legend>
+                <label
+                  ><input type="radio" name="jam-q1" value="artist" /> The
+                  look</label
+                >
+                <label
+                  ><input type="radio" name="jam-q1" value="coder" /> The
+                  rules</label
+                >
+                <label
+                  ><input type="radio" name="jam-q1" value="designer" /> The
+                  fun and the balance</label
+                >
+              </fieldset>
+              <fieldset class="jam-helper__q">
+                <legend>2. Which job sounds best?</legend>
+                <label
+                  ><input type="radio" name="jam-q2" value="artist" /> Making
+                  assets</label
+                >
+                <label
+                  ><input type="radio" name="jam-q2" value="coder" /> Making
+                  things work</label
+                >
+                <label
+                  ><input type="radio" name="jam-q2" value="designer" />
+                  Testing and improving the idea</label
+                >
+              </fieldset>
+              <fieldset class="jam-helper__q">
+                <legend>3. Which tools do you want to use?</legend>
+                <label
+                  ><input type="radio" name="jam-q3" value="artist" /> Art and
+                  terrain tools</label
+                >
+                <label
+                  ><input type="radio" name="jam-q3" value="coder" /> Scripts
+                  and logic</label
+                >
+                <label
+                  ><input type="radio" name="jam-q3" value="designer" /> Play the
+                  game logging feedback in notepad</label
+                >
+              </fieldset>
+              <p
+                class="jam-form__error"
+                id="jam-helper-error"
+                role="alert"
+                hidden
+              ></p>
+              <button type="submit" class="btn btn--ghost js-only">
+                Suggest my role
+              </button>
+              <noscript>
+                <p class="jam-form__note">
+                  The role helper needs JavaScript. You can still pick any role
+                  above.
+                </p>
+              </noscript>
+            </form>
+            <div
+              class="jam-helper__result"
+              id="jam-helper-result"
+              aria-live="polite"
+            ></div>
+          </div>
+
+          <div class="jam-step__nav">
+            <button type="button" class="btn btn--ghost js-only" data-jam-prev="0">
+              Back
+            </button>
+            <button
+              type="button"
+              class="btn btn--primary js-only"
+              data-jam-next="2"
+              disabled
+            >
+              Continue to Next Step
+            </button>
+          </div>
+        </section>
+
+        <!-- Step 2 -->
+        <section
+          class="jam-step"
+          id="step-2"
+          data-jam-step="2"
+          aria-labelledby="step-2-title"
+        >
+          <span id="prep" class="jam-anchor" aria-hidden="true"></span>
+          <p class="jam-step__eyebrow">Step 3</p>
+          <h2 id="step-2-title" class="jam-step__title" tabindex="-1">
+            Role prep
+          </h2>
+          <p class="section__lead">
+            Do 3 short tasks for your role: one on YouTube, one in Steam, and
+            one practice task. Each task has a checkbox. Your progress is saved
+            on this device.
+          </p>
+
+          <p class="jam-prep__banner js-only" data-jam-prep-banner hidden></p>
+
+          <div
+            class="jam-prep__tabs js-only"
+            role="group"
+            aria-label="Preview another role's tutorial list"
+            data-jam-prep-tabs
+            hidden
+          >
+            <button type="button" class="jam-prep__tab" data-jam-preview-role="artist">
+              Artist tutorials
+            </button>
+            <button type="button" class="jam-prep__tab" data-jam-preview-role="coder">
+              Coder tutorials
+            </button>
+            <button type="button" class="jam-prep__tab" data-jam-preview-role="designer">
+              Designer tutorials
+            </button>
+          </div>
+
+          <div class="jam-prep-panel" id="prep-artist" data-jam-prep-panel="artist">
+            <h3 class="jam-prep-panel__title">Artist prep</h3>
+            <ul class="jam-tasks">
+              <li class="jam-task panel" data-jam-task-item>
+                <input
+                  class="jam-task__input"
+                  type="checkbox"
+                  id="prep-artist-0"
+                  data-jam-prep-input
+                  data-role="artist"
+                  data-task="0"
+                  data-task-title="Watch the Artist tutorial: terrain and props"
+                />
+                <div class="jam-task__main">
+                  <label class="jam-task__label" for="prep-artist-0">
+                    1. Watch the Artist tutorial: terrain and props
+                  </label>
+                  <p class="jam-task__desc">
+                    See how to sculpt terrain, paint textures, and place props
+                    in the editor.
+                  </p>
+                  <div class="jam-task__actions">
+                    <a href="https://www.youtube.com/@Realm-Game"
+                      class="jam-task__link"
+                      data-jam-video="artist:0"
+                      data-jam-location="prep_artist_0"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Watch on YouTube</a
+                    >
+                    <span class="jam-task__done">Done</span>
+                  </div>
+                </div>
+              </li>
+              <li class="jam-task panel" data-jam-task-item>
+                <input
+                  class="jam-task__input"
+                  type="checkbox"
+                  id="prep-artist-1"
+                  data-jam-prep-input
+                  data-role="artist"
+                  data-task="1"
+                  data-task-title="Open the editor and sculpt or paint terrain for 5 minutes"
+                />
+                <div class="jam-task__main">
+                  <label class="jam-task__label" for="prep-artist-1">
+                    2. Open the editor and sculpt or paint terrain for 5 minutes
+                  </label>
+                  <p class="jam-task__desc">
+                    The editor is inside the game. Press PLAY in Steam, then
+                    open MAP EDITOR.
+                  </p>
+                  <div class="jam-task__actions">
+                    <a href="https://store.steampowered.com/app/5537420/"
+                      class="jam-task__link"
+                      data-jam-link="demo"
+                      data-jam-placement="prep_artist_1"
+                      data-jam-steam-link
+                      data-jam-location="prep_artist_1"
+                      data-jam-track-role="artist"
+                      data-jam-track-step="2"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Open the demo on Steam</a
+                    >
+                    <span class="jam-task__done">Done</span>
+                  </div>
+                </div>
+              </li>
+              <li class="jam-task panel" data-jam-task-item>
+                <input
+                  class="jam-task__input"
+                  type="checkbox"
+                  id="prep-artist-2"
+                  data-jam-prep-input
+                  data-role="artist"
+                  data-task="2"
+                  data-task-title="Make an icon and a 3D model with the AI tools, then place 5 props"
+                />
+                <div class="jam-task__main">
+                  <label class="jam-task__label" for="prep-artist-2">
+                    3. Make 1 icon and 1 3D model with the AI tools, then place
+                    5 props in the editor
+                  </label>
+                  <p class="jam-task__desc">
+                    Use the AI assistant and the linked AI art tools inside the
+                    editor.
+                  </p>
+                  <div class="jam-task__actions">
+                    <a href="https://store.steampowered.com/app/5537420/"
+                      class="jam-task__link"
+                      data-jam-link="demo"
+                      data-jam-placement="prep_artist_2"
+                      data-jam-steam-link
+                      data-jam-location="prep_artist_2"
+                      data-jam-track-role="artist"
+                      data-jam-track-step="2"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Open the game in Steam</a
+                    >
+                    <span class="jam-task__done">Done</span>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="jam-prep-panel" id="prep-coder" data-jam-prep-panel="coder">
+            <h3 class="jam-prep-panel__title">Coder prep</h3>
+            <ul class="jam-tasks">
+              <li class="jam-task panel" data-jam-task-item>
+                <input
+                  class="jam-task__input"
+                  type="checkbox"
+                  id="prep-coder-0"
+                  data-jam-prep-input
+                  data-role="coder"
+                  data-task="0"
+                  data-task-title="Watch the Coder tutorial: editor and scripting basics"
+                />
+                <div class="jam-task__main">
+                  <label class="jam-task__label" for="prep-coder-0">
+                    1. Watch the Coder tutorial: editor and scripting basics
+                  </label>
+                  <p class="jam-task__desc">
+                    See how triggers, scripts, and unit stats work in the
+                    editor.
+                  </p>
+                  <div class="jam-task__actions">
+                    <a href="https://www.youtube.com/@Realm-Game"
+                      class="jam-task__link"
+                      data-jam-video="coder:0"
+                      data-jam-location="prep_coder_0"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Watch on YouTube</a
+                    >
+                    <span class="jam-task__done">Done</span>
+                  </div>
+                </div>
+              </li>
+              <li class="jam-task panel" data-jam-task-item>
+                <input
+                  class="jam-task__input"
+                  type="checkbox"
+                  id="prep-coder-1"
+                  data-jam-prep-input
+                  data-role="coder"
+                  data-task="1"
+                  data-task-title="Open the editor, add 1 script, and test play the map"
+                />
+                <div class="jam-task__main">
+                  <label class="jam-task__label" for="prep-coder-1">
+                    2. Open the editor, add 1 script, and test play the map
+                  </label>
+                  <p class="jam-task__desc">
+                    The editor is inside the game. Press PLAY in Steam, then
+                    open MAP EDITOR.
+                  </p>
+                  <div class="jam-task__actions">
+                    <a href="https://store.steampowered.com/app/5537420/"
+                      class="jam-task__link"
+                      data-jam-link="demo"
+                      data-jam-placement="prep_coder_1"
+                      data-jam-steam-link
+                      data-jam-location="prep_coder_1"
+                      data-jam-track-role="coder"
+                      data-jam-track-step="2"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Open the demo on Steam</a
+                    >
+                    <span class="jam-task__done">Done</span>
+                  </div>
+                </div>
+              </li>
+              <li class="jam-task panel" data-jam-task-item>
+                <input
+                  class="jam-task__input"
+                  type="checkbox"
+                  id="prep-coder-2"
+                  data-jam-prep-input
+                  data-role="coder"
+                  data-task="2"
+                  data-task-title="Open the AI assistant in the editor and ask it for 1 change"
+                />
+                <div class="jam-task__main">
+                  <label class="jam-task__label" for="prep-coder-2">
+                    3. Open the AI assistant in the editor and ask it for 1
+                    change
+                  </label>
+                  <p class="jam-task__desc">
+                    The AI assistant writes the first version of a script with
+                    you.
+                  </p>
+                  <div class="jam-task__actions">
+                    <a href="https://store.steampowered.com/app/5537420/"
+                      class="jam-task__link"
+                      data-jam-link="demo"
+                      data-jam-placement="prep_coder_2"
+                      data-jam-steam-link
+                      data-jam-location="prep_coder_2"
+                      data-jam-track-role="coder"
+                      data-jam-track-step="2"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Open the game in Steam</a
+                    >
+                    <span class="jam-task__done">Done</span>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="jam-prep-panel" id="prep-designer" data-jam-prep-panel="designer">
+            <h3 class="jam-prep-panel__title">Designer prep</h3>
+            <ul class="jam-tasks">
+              <li class="jam-task panel" data-jam-task-item>
+                <input
+                  class="jam-task__input"
+                  type="checkbox"
+                  id="prep-designer-0"
+                  data-jam-prep-input
+                  data-role="designer"
+                  data-task="0"
+                  data-task-title="Watch the Designer tutorial and 1 gameplay video"
+                />
+                <div class="jam-task__main">
+                  <label class="jam-task__label" for="prep-designer-0">
+                    1. Watch the Designer tutorial: design a fun map, and a gameplay video
+                  </label>
+                  <p class="jam-task__desc">
+                    Learn how to design a fun map, then watch a real match.
+                  </p>
+                  <div class="jam-task__actions">
+                    <a href="https://www.youtube.com/@Realm-Game"
+                      class="jam-task__link"
+                      data-jam-video="designer:0"
+                      data-jam-location="prep_designer_0_tutorial"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Watch the Designer tutorial</a
+                    >
+                    <a href="https://youtu.be/C8BISUKnB2A"
+                      class="jam-task__link"
+                      data-jam-video="designer:1"
+                      data-jam-location="prep_designer_0_gameplay"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Watch the gameplay video</a
+                    >
+                    <span class="jam-task__done">Done</span>
+                  </div>
+                </div>
+              </li>
+              <li class="jam-task panel" data-jam-task-item>
+                <input
+                  class="jam-task__input"
+                  type="checkbox"
+                  id="prep-designer-1"
+                  data-jam-prep-input
+                  data-role="designer"
+                  data-task="1"
+                  data-task-title="Download the demo, play a match, and note one thing you liked and one you did not"
+                />
+                <div class="jam-task__main">
+                  <label class="jam-task__label" for="prep-designer-1">
+                    2. Download the demo, play a match, and note one thing you
+                    liked and one you did not
+                  </label>
+                  <p class="jam-task__desc">
+                    Download any map from the 'Map Discovery' screen. Do a play test for inspiration. Write notes on the experience.
+                  </p>
+                  <div class="jam-task__actions">
+                    <a href="https://store.steampowered.com/app/5537420/"
+                      class="jam-task__link"
+                      data-jam-link="demo"
+                      data-jam-placement="prep_designer_1"
+                      data-jam-steam-link
+                      data-jam-location="prep_designer_1"
+                      data-jam-track-role="designer"
+                      data-jam-track-step="2"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Open the demo on Steam</a
+                    >
+                    <span class="jam-task__done">Done</span>
+                  </div>
+                </div>
+              </li>
+              <li class="jam-task panel" data-jam-task-item>
+                <input
+                  class="jam-task__input"
+                  type="checkbox"
+                  id="prep-designer-2"
+                  data-jam-prep-input
+                  data-role="designer"
+                  data-task="2"
+                  data-task-title="Write three rules or mechanics you want in your map"
+                />
+                <div class="jam-task__main">
+                  <label class="jam-task__label" for="prep-designer-2">
+                    3. Write three rules or mechanics you want in your map
+                  </label>
+                  <p class="jam-task__desc">
+                    Start a design document. Write your ideas down to share with your team.
+                  </p>
+                  <div class="jam-task__actions">
+                    <a
+                      class="jam-task__link"
+                      href="#idea"
+                      data-jam-step-link="3"
+                      >Go to your map idea</a
+                    >
+                    <span class="jam-task__done">Done</span>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <p class="jam-curious" data-jam-curious>
+            Curious? See the
+            <a href="#prep-artist" data-jam-preview-role="artist"
+              >Artist tutorials</a
+            >,
+            <a href="#prep-coder" data-jam-preview-role="coder"
+              >Coder tutorials</a
+            >, or
+            <a href="#prep-designer" data-jam-preview-role="designer"
+              >Designer tutorials</a
+            >.
+          </p>
+
+          <div class="jam-step__nav">
+            <button type="button" class="btn btn--ghost js-only" data-jam-prev="1">
+              Back
+            </button>
+            <button
+              type="button"
+              class="btn btn--primary js-only"
+              data-jam-next="3"
+              disabled
+            >
+              Continue to Next Step
+            </button>
+          </div>
+        </section>
+
+        <!-- Step 3 -->
+        <section
+          class="jam-step"
+          id="step-3"
+          data-jam-step="3"
+          aria-labelledby="step-3-title"
+        >
+          <span id="idea" class="jam-anchor" aria-hidden="true"></span>
+          <p class="jam-step__eyebrow">Step 4</p>
+          <h2 id="step-3-title" class="jam-step__title" tabindex="-1">
+            Your map idea
+          </h2>
+          <p class="section__lead">
+            Write one short idea. Your team will vote on all the ideas. Everyone
+            will help build the winning idea.
+          </p>
+
+          <form class="panel jam-idea-form" id="jam-idea-form" novalidate>
+            <div class="jam-field">
+              <label for="idea-name">Idea name</label>
+              <input
+                id="idea-name"
+                name="idea-name"
+                type="text"
+                maxlength="80"
+                placeholder="Example: Siege of the Broken Bridge"
+                autocomplete="off"
+                aria-describedby="idea-name-error"
+              />
+              <p class="jam-form__error" id="idea-name-error" role="alert" hidden></p>
+            </div>
+            <div class="jam-field">
+              <label for="idea-pitch">One-sentence pitch</label>
+              <input
+                id="idea-pitch"
+                name="idea-pitch"
+                type="text"
+                maxlength="200"
+                placeholder="One sentence: what is the map, and why is it fun?"
+                autocomplete="off"
+                aria-describedby="idea-pitch-error"
+              />
+              <p class="jam-form__error" id="idea-pitch-error" role="alert" hidden></p>
+            </div>
+            <div class="jam-field">
+              <label for="idea-fun">
+                What makes it fun?
+                <span class="jam-field__hint">(2 to 3 sentences)</span>
+              </label>
+              <textarea
+                id="idea-fun"
+                name="idea-fun"
+                rows="4"
+                maxlength="600"
+                placeholder="Describe the moment players will remember."
+              ></textarea>
+            </div>
+            <div class="jam-field">
+              <label for="idea-role">Main role you will take on the map</label>
+              <select id="idea-role" name="idea-role">
+                <option value="artist">Artist</option>
+                <option value="coder">Coder</option>
+                <option value="designer">Designer</option>
+              </select>
+            </div>
+            <p class="jam-form__error" id="jam-idea-error" role="alert" hidden></p>
+            <div class="btn-row">
+              <button
+                type="submit"
+                class="btn btn--primary js-only"
+                id="jam-idea-save"
+              >
+                Save my idea
+              </button>
+            </div>
+            <noscript>
+              <p class="jam-form__note">
+                Saving your idea needs JavaScript. Write your idea in a note
+                app and bring it to Discord.
+              </p>
+            </noscript>
+          </form>
+
+          <article class="panel jam-idea-card" id="jam-idea-card" hidden>
+            <p class="rule-heading">
+              <span class="rule-heading__line"></span> Your saved idea
+            </p>
+            <h3 id="jam-idea-card-name"></h3>
+            <dl class="jam-idea-card__facts">
+              <dt>Pitch</dt>
+              <dd id="jam-idea-card-pitch"></dd>
+              <dt>What makes it fun</dt>
+              <dd id="jam-idea-card-fun"></dd>
+              <dt>Main role</dt>
+              <dd id="jam-idea-card-role"></dd>
+            </dl>
+            <div class="btn-row">
+              <button type="button" class="btn btn--outline js-only" id="jam-idea-edit">
+                Edit
+              </button>
+              <button type="button" class="btn btn--primary js-only" id="jam-idea-copy">
+                Copy for Discord
+              </button>
+            </div>
+            <p class="jam-status" id="jam-idea-status" role="status"></p>
+          </article>
+          <p class="jam-form__note js-only">
+            Saved on this device only. You can edit your idea at any time.
+          </p>
+
+          <div class="jam-step__nav">
+            <button type="button" class="btn btn--ghost js-only" data-jam-prev="2">
+              Back
+            </button>
+            <button
+              type="button"
+              class="btn btn--primary js-only"
+              data-jam-next="4"
+              disabled
+            >
+              Continue to Discord
+            </button>
+          </div>
+        </section>
+
+        <!-- Step 4 -->
+        <section
+          class="jam-step"
+          id="step-4"
+          data-jam-step="4"
+          aria-labelledby="step-4-title"
+        >
+          <span id="discord" class="jam-anchor" aria-hidden="true"></span>
+          <p class="jam-step__eyebrow">Step 5</p>
+          <h2 id="step-4-title" class="jam-step__title" tabindex="-1">
+            Join Discord
+          </h2>
+          <p class="section__lead">
+            This is the last step. Discord is where you meet your team and build
+            your map. The server has its own check: it asks for a code that you
+            get from the game on Steam.
+          </p>
+
+          <div class="panel jam-howto">
+            <h3>How to get your invite code</h3>
+            <ol class="jam-howto__list">
+              <li class="jam-howto__item">
+                <div class="jam-howto__text">
+                  <h4>Open Realm in Steam</h4>
+                  <p>
+                    Open your Steam library and press <strong>PLAY</strong> on
+                    Realm.
+                  </p>
+                  <p>
+                    <strong>Game download link:</strong>
+                    <a href="https://store.steampowered.com/app/5537420/"
+                      data-jam-link="demo"
+                      data-jam-placement="discord_howto"
+                      data-jam-steam-link
+                      data-jam-location="discord_howto"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >steam.realm-game.com</a
+                    >
+                  </p>
+                </div>
+                <picture class="jam-howto__img">
+                  <img
+                    src="/assets/jam/discord-step-1-steam.avif"
+                    alt="Realm in the Steam library with the green PLAY button marked in red"
+                    width="1100"
+                    height="452"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </li>
+              <li class="jam-howto__item">
+                <div class="jam-howto__text">
+                  <h4>Press DISCORD in the main menu</h4>
+                </div>
+                <picture class="jam-howto__img jam-howto__img--narrow">
+                  <img
+                    src="/assets/jam/discord-step-2-menu.avif"
+                    alt="Realm main menu side panel with the DISCORD button marked in red"
+                    width="613"
+                    height="982"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </li>
+              <li class="jam-howto__item">
+                <div class="jam-howto__text">
+                  <h4>Find the captcha phrase and join</h4>
+                  <p>
+                    The discord questionnaire will require the captcha phrase.
+                  </p>
+                </div>
+                <picture class="jam-howto__img">
+                  <img
+                    src="/assets/jam/discord-step-4-phrase.avif"
+                    alt="Join the Realm Community window with the Community verification phrase and the JOIN OUR DISCORD button"
+                    width="746"
+                    height="531"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </li>
+            </ol>
+          </div>
+
+          <div class="panel jam-discord-cta">
+            <div>
+              <h3>Open Discord</h3>
+              <p class="text-muted">
+                Join the Realm Discord server and send your phrase in the
+                application. Then post the 3 messages below.
+              </p>
+            </div>
+            <a href="https://discord.realm-game.com"
+              class="btn btn--primary"
+              data-jam-link="discordInvite"
+              data-jam-discord-link
+              data-jam-location="discord_step"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Join the Realm Discord</a
+            >
+          </div>
+
+          <h3 class="jam-subhead">Copy-ready messages for the 3 Discord tasks</h3>
+          <p class="section__lead">
+            Copy one message for each channel. Change the [brackets] before you
+            post.
+          </p>
+
+          <div class="jam-discord-tasks">
+            <article class="panel jam-discord-task" data-jam-discord-task="introduce">
+              <h4>1. Introduce yourself</h4>
+              <p class="jam-discord-task__channel">In the introductions channel</p>
+              <pre class="jam-message" id="jam-msg-introduce">Hi! I'm [your name]. I'm joining the Code Jam as a [your role]. [One line about you.] I'm looking for a team to build a custom map with.</pre>
+              <div class="jam-discord-task__actions">
+                <button
+                  type="button"
+                  class="btn btn--ghost js-only"
+                  data-jam-copy-message="introduce"
+                >
+                  Copy message
+                </button>
+                <span
+                  class="jam-status"
+                  data-jam-copy-status="introduce"
+                  role="status"
+                ></span>
+              </div>
+              <label class="jam-discord-check">
+                <input
+                  type="checkbox"
+                  data-jam-discord-input="introduce"
+                />
+                I introduced myself in the introductions channel
+              </label>
+            </article>
+
+            <article class="panel jam-discord-task" data-jam-discord-task="team">
+              <h4>2. Ask for a team</h4>
+              <p class="jam-discord-task__channel">In the find-a-team channel</p>
+              <pre class="jam-message" id="jam-msg-team">Hi! I'm a [your role] looking for a team. Time zone: [your time zone]. I'd like to build: [your idea name — one sentence pitch].</pre>
+              <div class="jam-discord-task__actions">
+                <button
+                  type="button"
+                  class="btn btn--ghost js-only"
+                  data-jam-copy-message="team"
+                >
+                  Copy message
+                </button>
+                <span class="jam-status" data-jam-copy-status="team" role="status"></span>
+              </div>
+              <label class="jam-discord-check">
+                <input type="checkbox" data-jam-discord-input="team" />
+                I asked for a team in the find-a-team channel
+              </label>
+            </article>
+
+            <article class="panel jam-discord-task" data-jam-discord-task="pitch">
+              <h4>3. Pitch your idea</h4>
+              <p class="jam-discord-task__channel">In the map-ideas channel</p>
+              <pre class="jam-message" id="jam-msg-pitch">Map idea: [name]
+Pitch: [one sentence]
+What makes it fun: [2 to 3 sentences]
+Main role: [your role]</pre>
+              <div class="jam-discord-task__actions">
+                <button
+                  type="button"
+                  class="btn btn--ghost js-only"
+                  data-jam-copy-message="pitch"
+                >
+                  Copy message
+                </button>
+                <span class="jam-status" data-jam-copy-status="pitch" role="status"></span>
+              </div>
+              <label class="jam-discord-check">
+                <input type="checkbox" data-jam-discord-input="pitch" />
+                I pitched my idea in the map-ideas channel
+              </label>
+            </article>
+          </div>
+
+          <div class="jam-step__nav">
+            <button type="button" class="btn btn--ghost js-only" data-jam-prev="3">
+              Back
+            </button>
+            <button
+              type="button"
+              class="btn btn--primary js-only"
+              data-jam-next="5"
+              disabled
+            >
+              I am done — next step
+            </button>
+          </div>
+        </section>
+
+        <!-- Step 5 -->
+        <section
+          class="jam-step"
+          id="step-5"
+          data-jam-step="5"
+          aria-labelledby="step-5-title"
+        >
+          <span id="done" class="jam-anchor" aria-hidden="true"></span>
+          <p class="jam-step__eyebrow">Done</p>
+          <h2 id="step-5-title" class="jam-step__title" tabindex="-1">
+            You are ready
+          </h2>
+          <p class="jam-done__line" data-jam-copy="doneLine">
+            You are ready. Monitor the find-a-team channel for a team channel invite, or ask the mods for an assignment.
+          </p>
+
+          <div class="btn-row">
+            <button type="button" class="btn btn--primary js-only" id="jam-share">
+              Invite a friend to the jam
+            </button>
+          </div>
+          <p class="jam-status" id="jam-share-status" role="status"></p>
+
+          <div class="jam-step__nav">
+            <button type="button" class="btn btn--ghost js-only" data-jam-prev="4">
+              Back
+            </button>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap site-footer__inner">
+        <p class="brand">
+          <span class="brand__name">Realm</span>
+        </p>
+        <div class="site-footer__links">
+          <a
+            class="site-footer__icon"
+            href="https://www.youtube.com/@Realm-Game"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="YouTube"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8zM9.8 15.5v-7l6.3 3.5-6.3 3.5z"
+              />
+            </svg>
+          </a>
+          <a
+            class="site-footer__icon"
+            href="https://discord.realm-game.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Discord"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.894.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"
+              />
+            </svg>
+          </a>
+          <a
+            class="site-footer__icon"
+            href="https://store.steampowered.com/app/5372260"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Steam"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M11.979 0C5.678 0 .511 4.86.022 11.037l6.432 2.658c.545-.371 1.203-.59 1.912-.59.063 0 .125.004.188.008l2.861-4.142V8.91c0-2.495 2.028-4.524 4.524-4.524 2.494 0 4.524 2.029 4.524 4.524s-2.03 4.524-4.524 4.524h-.105l-4.076 2.911c0 .052.005.105.005.159 0 1.875-1.515 3.396-3.39 3.396-1.635 0-3.016-1.173-3.331-2.727L.436 14.57C1.718 19.999 6.382 24 12 24c6.627 0 12-5.373 12-12S18.606 0 11.979 0zM7.545 18.23c-.328.79-1.11 1.348-2.023 1.348-1.214 0-2.199-.985-2.199-2.199 0-.806.434-1.51 1.082-1.895l2.484 1.025c.037.625.268 1.204.656 1.721zm8.4-7.054c-1.25 0-2.262-1.013-2.262-2.262s1.012-2.262 2.262-2.262 2.262 1.013 2.262 2.262-1.012 2.262-2.262 2.262zm-7.558 5.727c0-.495.202-.942.528-1.267l-2.043-.844c-.144.425-.224.88-.224 1.354 0 1.258.625 2.37 1.583 3.036-.343-.608-.544-1.309-.544-2.062z"
+              />
+            </svg>
+          </a>
+          <a href="/forum/">Forum</a>
+          <a href="/jam/">Code Jam</a>
+          <a
+            href="/#subscribe"
+            class="site-footer__subscribe"
+            id="footer-subscribe-link"
+            data-sender-trigger="subscribe"
+            >Subscribe</a
+          >
+          <a href="/#donate">Donate</a>
+          <a
+            class="nav__download"
+            href="https://store.steampowered.com/app/5372260"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Download</a
+          >
+          <a
+            class="site-footer__icon"
+            href="https://github.com/RealmArcade/Realm"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/js/jam-config.js" defer></script>
+    <script src="/js/jam-common.js" defer></script>
+    <script src="/js/jam-start.js" defer></script>
+  </body>
+</html>
